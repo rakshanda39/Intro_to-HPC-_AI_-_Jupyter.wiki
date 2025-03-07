@@ -47,3 +47,62 @@ No coding needed! Teach AI to recognize hand gestures (✋✊✌️).
 A Jupyter Notebook is like a smart digital notebook where you can write and run Python code in small sections (cells). Think of it as typing notes and instantly running experiments on a computer! 📝💡  
 
 🔹 **Jupyter = Digital Lab Notebook for AI & Coding! 🚀** 
+
+## 🖥️ Getting Started with Jupyter on HPC  
+
+We will use **CSUSB’s High-Performance Computing (HPC) system** to run our AI code. Follow these steps to access **JupyterHub on HPC**.
+
+### 🚀 Step 1: Log In to HPC with CI Logon 🔐  
+Let’s get you authenticated! Here’s how:
+
+1️⃣ **Go to the CI Logon Portal**  
+   - Open [CI Logon](https://csusb-hpc.nrp-nautilus.io/) in your browser.  
+   - You’ll see a consent form asking for access to your credentials.  
+
+2️⃣ **Review the Attribute Release**  
+   The CSUSB HPC system requires access to:  
+   - Your CI Logon **user ID** 🆔  
+   - Your **name** 📛  
+   - Your **email address** 📧  
+   - Your **username and institution** 🏢  
+
+3️⃣ **Select Your Identity Provider & Log In**  
+   - Choose **"California State University, San Bernardino"** 🎓 from the dropdown.  
+   - Check **"Remember this selection"** to save time next login. ✅  
+   - Click **Log On** to proceed. 🚀  
+
+---
+
+### 🖥️ Step 2: Launch Your JupyterHub Server  
+Now that you’re logged in, let’s start **Jupyter on HPC**!  
+
+1️⃣ **Go to Server Options**  
+   - Once inside JupyterHub, you’ll see a **server configuration page**.  
+
+2️⃣ **Start Your Server!** 🚀  
+   - Click the **big orange Start button** to launch your Jupyter environment! 🎉  
+   - **Stopping Your Server:** When finished, go to **File > Hub Control Panel > Stop Server** to properly exit.  
+
+---
+
+### 🏃‍♀️ Step 3: Get to Work in JupyterHub  
+Your HPC Jupyter environment is ready—let’s start coding!  
+
+1️⃣ **Check Out the Launcher Page**  
+   - You’ll see several options like:  
+     - **Notebook:** Start a **Jupyter Notebook** (e.g., Python 3 🐍).  
+     - **Console:** Open a Python console for quick commands 📟.  
+     - **Other:** Access Terminal, Text File, Markdown File, or Help 📚.  
+
+2️⃣ **Open a Notebook or File**  
+   - Click **Notebook → Python 3 (ipykernel)** to start coding! ✍️  
+   - You can also browse and open existing files. 📂  
+
+3️⃣ **Run Your Code & Save Your Work**  
+   - Type your **Python code** and press **Shift + Enter** to run.  
+   - Save often to keep your work safe! 💾  
+
+---
+
+🔗 **[Go to CSUSB HPC Jupyter](https://csusb-hpc.nrp-nautilus.io/)** and start coding! 🚀  
+
