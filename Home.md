@@ -202,12 +202,12 @@ print("Nice to meet you, " + name + "!")  # This will print: "Nice to meet you, 
 
 ### 🔗 Additional AI & HPC Resources 📚  
 
-- <a href="https://www.elementsofai.com/" target="_blank">Beginner’s Guide to AI</a>  
-- <a href="https://www.codecademy.com/learn/learn-python-3" target="_blank">Learn Python with Fun Projects</a>  
-- <a href="https://experiments.withgoogle.com/collection/ai" target="_blank">AI Experiments for Kids</a>  
-- <a href="https://www.coursera.org/learn/machine-learning" target="_blank">Intro to AI & Machine Learning</a>  
-- <a href="https://www.fast.ai/" target="_blank">Build Your First AI Model</a>  
-- <a href="https://www.hpcwire.com/" target="_blank">Stay Updated with HPC News & Trends</a>  
+- [Beginner’s Guide to AI](https://www.elementsofai.com/)
+- [Learn Python with Fun Projects](https://www.codecademy.com/learn/learn-python-3)
+- [AI Experiments for Kids](https://experiments.withgoogle.com/collection/ai)
+- [Intro to AI & Machine Learning](https://www.coursera.org/learn/machine-learning)
+- [Build Your First AI Model](https://www.fast.ai/)
+- [Stay Updated with HPC News & Trends](https://www.hpcwire.com/) 
 -[Jupyter on HPC: Best Practices](https://enccs.se/tutorials/2024/05/jupyter-notebooks-on-a-supercomputer)  
 
 🎉 You did it! Keep exploring AI & HPC, and see you at the next workshop! 🚀  
