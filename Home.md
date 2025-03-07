@@ -189,4 +189,26 @@ print("Nice to meet you, " + name + "!")  # This will print: "Nice to meet you, 
 3️⃣ Watch AI try to guess your drawings! 🎨  
 
 ---
+## 🎯 6. Wrap-Up & Next Steps   
+🎉 Great job! You explored AI, learned Python, and even trained an AI model on **HPC**! Here’s what we covered:  
+✅ AI is all around us—from voice assistants to movie recommendations! 🎥🎶  
+✅ Jupyter Notebooks on **HPC** let us write and run Python code efficiently on powerful machines! 🚀🖥️  
+✅ We wrote Python code: printing, doing math, and taking user input 🐍✍️  
+✅ We trained an AI model—leveraging HPC resources for fast computations! 🎓🤖  
+
+🚀 **Next Workshop:** We’ll explore real AI datasets, perform data analysis, and create stunning visualizations using Python on HPC! 📊✨  
+
+---
+
+### 🔗 Additional AI & HPC Resources 📚  
+
+- <a href="https://www.elementsofai.com/" target="_blank">Beginner’s Guide to AI</a>  
+- <a href="https://www.codecademy.com/learn/learn-python-3" target="_blank">Learn Python with Fun Projects</a>  
+- <a href="https://experiments.withgoogle.com/collection/ai" target="_blank">AI Experiments for Kids</a>  
+- <a href="https://www.coursera.org/learn/machine-learning" target="_blank">Intro to AI & Machine Learning</a>  
+- <a href="https://www.fast.ai/" target="_blank">Build Your First AI Model</a>  
+- <a href="https://www.hpcwire.com/" target="_blank">Stay Updated with HPC News & Trends</a>  
+- <a href="https://www.pdc.kth.se/docs/tutorials/jupyter-on-hpc.html" target="_blank">Jupyter on HPC: Best Practices</a>  
+
+🎉 You did it! Keep exploring AI & HPC, and see you at the next workshop! 🚀  
 
