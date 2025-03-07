@@ -102,6 +102,9 @@ Your HPC Jupyter environment is ready—let’s start coding!
    - Type your **Python code** and press **Shift + Enter** to run.  
    - Save often to keep your work safe! 💾  
 
+💡 **Why HPC Jupyter?** No installation required! Just log in, launch your Jupyter server, and start coding on a powerful computing system. 🚀  
+
+
 ---
 
 
