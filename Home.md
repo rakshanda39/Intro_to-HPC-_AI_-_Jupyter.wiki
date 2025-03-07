@@ -6,7 +6,7 @@
 ## 📌 What You Will Learn 🧠💡  
 ✅ What AI is and how you already use it every day 🎬📱🤖  
 ✅ Hands-on AI demos (like ChatGPT and DALL·E) 🎨📝  
-✅ **How to use Jupyter Notebooks on CSUSB HPC**  🖥️📊  
+✅ How to use Jupyter Notebooks on CSUSB HPC 🖥️📊  
 ✅ Python programming: Print messages, do math, and interact with AI 🐍💻  
 ✅ No-code AI activities (Train an AI with just a few clicks!) 🔗🚀  
 
