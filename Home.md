@@ -107,4 +107,74 @@ Your HPC Jupyter environment is ready—let’s start coding!
 
 ---
 
+## 🐍 Your First Python Code on HPC 🚀
+
+### 🔹 Print a Message 📢  
+🔗 **[ChatGPT explanation for the code](https://chatgpt.com/share/67ca8582-ff54-8007-8b54-fdb20e7a2eae)**  
+
+1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
+2️⃣ Copy and paste the following code:  
+
+```python
+# The print function outputs the message to the screen
+print("Hello AI World!")  # This will display "Hello AI World!" in the output
+```
+
+3️⃣ Press **Shift + Enter** or click the **Run** button ▶ to execute the code! 🎉  
+✅ **Expected Output:** `"Hello AI World!"` printed below the cell.  
+
+---
+
+### 🔹 Do Basic Math ➕➖  
+🔗 **[ChatGPT explanation for the code](https://chatgpt.com/share/67ca85e9-14e4-8007-915e-52296edf7a85)**  
+
+1️⃣ Click **+ Code** to add another code cell.  
+2️⃣ Copy and paste the following code:  
+
+```python
+# Assigning the value 10 to variable 'a'
+a = 10
+
+# Assigning the value 5 to variable 'b'
+b = 5
+
+# Calculating the sum of 'a' and 'b' and storing it in the variable 'sum'
+sum = a + b
+
+# Printing the result of the sum to the screen
+print("The sum is:", sum)  # This will print: "The sum is: 15"
+```
+
+3️⃣ Press **Shift + Enter** or click **Run** ▶.  
+🧐 **What's happening?** The computer adds `10 + 5` and prints the result! 🔢  
+✅ **Expected Output:** `"The sum is: 15"` 🎉  
+
+---
+
+### 🔹 AI-Powered Interaction 🤖  
+🔗 **[ChatGPT explanation for the code](https://chatgpt.com/share/67ca863c-1224-8007-af21-fac1f0d866a5)**  
+
+1️⃣ Click **+ Code** to add another code cell.  
+2️⃣ Copy and paste the following code:  
+
+```python
+# Asking the user for their name and storing the input in the variable 'name'
+name = input("What’s your name? ")
+
+# Printing a greeting message that includes the user's name
+print("Nice to meet you, " + name + "!")  # This will print: "Nice to meet you, [name]!"
+```
+
+3️⃣ Press **Shift + Enter** or click **Run** ▶.   
+4️⃣ Type your name when prompted and press **Enter**.  
+✅ **Expected Output:** `"Nice to meet you, [Your Name]!"`  
+
+---
+
+🎯 **Challenge:** Modify the message or numbers and rerun!  
+
+💡 **Extra Tip:** If you encounter any issues, restart the kernel by going to **Kernel > Restart Kernel** and re-run your code cells.  
+
+---
+ 
 
