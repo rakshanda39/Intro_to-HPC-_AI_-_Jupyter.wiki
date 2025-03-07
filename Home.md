@@ -104,5 +104,4 @@ Your HPC Jupyter environment is ready—let’s start coding!
 
 ---
 
-🔗 **[Go to CSUSB HPC Jupyter](https://csusb-hpc.nrp-nautilus.io/)** and start coding! 🚀  
 
