@@ -176,5 +176,17 @@ print("Nice to meet you, " + name + "!")  # This will print: "Nice to meet you, 
 💡 **Extra Tip:** If you encounter any issues, restart the kernel by going to **Kernel > Restart Kernel** and re-run your code cells.  
 
 ---
- 
+ ##  🎭 5. No-Code AI Activity (Hands-On!) 🎨
+### 🔹 Train Your Own AI! 🏆
+1️⃣ Go to Teachable Machine  
+2️⃣ Choose **Image Project → Standard Image Model**  
+3️⃣ Train AI to recognize three hand gestures (✋✊✌️)  
+4️⃣ Click **Train Model → Preview** to test!  
+
+### 🔹 Play Quick, Draw! (AI That Learns From Your Sketches) ✏️
+1️⃣ Go to Quick, Draw!  
+2️⃣ Draw simple objects (cat, house, tree)  
+3️⃣ Watch AI try to guess your drawings! 🎨  
+
+---
 
