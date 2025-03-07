@@ -107,7 +107,7 @@ Your HPC Jupyter environment is ready—let’s start coding!
 
 ---
 
-## 🐍 Your First Python Code on HPC 🚀
+## 🐍 4.Your First Python Code on HPC 🚀
 
 ### 🔹 Print a Message 📢  
 🔗 **[ChatGPT explanation for the code](https://chatgpt.com/share/67ca8582-ff54-8007-8b54-fdb20e7a2eae)**  
