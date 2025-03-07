@@ -208,7 +208,7 @@ print("Nice to meet you, " + name + "!")  # This will print: "Nice to meet you, 
 - <a href="https://www.coursera.org/learn/machine-learning" target="_blank">Intro to AI & Machine Learning</a>  
 - <a href="https://www.fast.ai/" target="_blank">Build Your First AI Model</a>  
 - <a href="https://www.hpcwire.com/" target="_blank">Stay Updated with HPC News & Trends</a>  
-- <a href="https://www.pdc.kth.se/docs/tutorials/jupyter-on-hpc.html" target="_blank">Jupyter on HPC: Best Practices</a>  
+-[Jupyter on HPC: Best Practices](https://enccs.se/tutorials/2024/05/jupyter-notebooks-on-a-supercomputer)  
 
 🎉 You did it! Keep exploring AI & HPC, and see you at the next workshop! 🚀  
 
