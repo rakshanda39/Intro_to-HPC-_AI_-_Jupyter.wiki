@@ -250,9 +250,10 @@ print("Nice to meet you, " + name + "!")  # This will print: "Nice to meet you, 
 ### 🔗 Additional AI & HPC Resources 📚  
 
 - [Microsoft Learn: AI Fundamentals](https://learn.microsoft.com/en-us/training/paths/azure-ai-fundamentals/)
-- [Microsoft Learn: Introduction to Python](https://learn.microsoft.com/en-us/training/paths/python-first-steps/)
-- [Microsoft Learn: Machine Learning Basics](https://learn.microsoft.com/en-us/training/paths/machine-learning/)
 - [Stay Updated with Microsoft AI News & Trends](https://www.microsoft.com/en-us/ai)
+- [Microsoft Azure HPC Solutions](https://azure.microsoft.com/en-us/solutions/hpc/)
+- [Microsoft Learn: High Performance Computing](https://learn.microsoft.com/en-us/training/paths/high-performance-computing/)
+
 
 
 🎉 You did it! Keep exploring AI & HPC, and see you at the next workshop! 🚀  
