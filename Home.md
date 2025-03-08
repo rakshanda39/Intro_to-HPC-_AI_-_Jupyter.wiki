@@ -92,6 +92,8 @@ Imagine you have a **kitchen** 🍳:
 🔹 **GPU = Best for AI, graphics, and big projects!** 🚀  
 🔹 **CPU = The brain of your computer!** 🖥️  
 
+**In a typical HPC setup, you might find multiple GPUs (often in the range of 4-100+ GPUs 💻🖥️) working together in parallel to run simulations, train AI models, and process large datasets efficiently. 🔄🤖**
+
 --- 
 ### **🚨 Warning: Please do not use GPU; use CPU instead. 💻**
 
