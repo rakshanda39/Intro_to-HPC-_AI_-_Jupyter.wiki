@@ -51,7 +51,7 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 --- 
 
 ### 🖥️ **What is HPC?** ⚡  
-High-Performance Computing (HPC) is like a **supercharged computer lab** that can process huge amounts of data and run complex simulations **way faster** than a regular computer. 🚀💡  
+High-Performance Computing (HPC) is like a **supercharged computer lab** that can process huge amounts of data and run complex simulations **way faster** than a regular computer. It uses both CPUs (Central Processing Units) and GPUs (Graphics Processing Units) to tackle different types of tasks efficiently.🚀💡  
 
 🔹 **HPC = A Supercomputer for Science & AI!** 🔬⚡
 
