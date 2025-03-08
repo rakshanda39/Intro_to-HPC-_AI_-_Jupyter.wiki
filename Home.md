@@ -15,10 +15,10 @@
 **AI = Machines that Think! 💡**  
 AI is when computers learn and make decisions like humans. You already use AI every day!  
 
-- 🗣️ Voice assistants like Siri, Alexa, Google Assistant  
-- 🎭 AI-generated art & text from ChatGPT & DALL·E  
-- 📸 Photo filters on Snapchat & Instagram  
-- 🎥 Movie & music recommendations on Netflix, YouTube, & Spotify  
+ 🗣️ Voice assistants like Siri, Alexa, Google Assistant  
+ 🎭 AI-generated art & text from ChatGPT & DALL·E  
+ 📸 Photo filters on Snapchat & Instagram  
+ Movie & music recommendations on Netflix, YouTube, & Spotify  
 
 💡 **Quick Thought:** Where else do you see AI? Jot down your ideas! 📝  
 
