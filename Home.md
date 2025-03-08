@@ -57,14 +57,14 @@ High-Performance Computing (HPC) is like a **supercharged computer lab** that ca
 
 ---
 
-🖥️ **What is a CPU?** ⚡  
+### 🖥️ **What is a CPU?** ⚡  
 A **CPU (Central Processing Unit)** is the **brain of a computer**. It handles everyday tasks like running apps, browsing the web, and processing commands **step by step**. 🖥️💡  
 
 🔹 **CPU = The Chef of Your Computer!** 👨‍🍳🧠  
 
 ---
 
-🖥️ **What is a GPU?** ⚡  
+### 🖥️ **What is a GPU?** ⚡  
 A **GPU (Graphics Processing Unit)** is a **specialized processor** designed to handle **multiple tasks at once**, especially for graphics, gaming, and AI. It processes data in **parallel**, making it much faster for complex visual and computing tasks. 🎮🚀  
 
 🔹 **GPU = The Team of Cooks for Big Tasks!** 👩‍🍳👨‍🍳🔥   
