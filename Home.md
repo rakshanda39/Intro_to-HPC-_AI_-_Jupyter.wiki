@@ -1,4 +1,4 @@
-# 🚀✨ Workshop 1 (HPC Version): ✨ AI Magic with Jupyter on HPC! ✨🚀
+# 🚀✨ Workshop 1 (HPC Version): ✨ AI Magic with Jupyter on High-Performance Computer (HPC)! ✨🚀
 
 ## 🎯 Goal  
 🎉 Welcome, future AI explorer! In this fun and interactive workshop, you'll discover how AI works, see cool demos, and even write your first AI-powered Python code—all while using **CSUSB's High-Performance Computing (HPC) system**. 🤖🔥  
@@ -55,6 +55,13 @@ High-Performance Computing (HPC) is like a **supercharged computer lab** that ca
 
 🔹 **HPC = A Supercomputer for Science & AI!** 🔬⚡
 
+---
+### 🌟 **Why HPC?** ⚡  
+So, why bother with HPC instead of just using your laptop? HPC is like having a turbo boost for your projects! 🚀 Here’s why it’s awesome:  
+- **Speed:** It crunches numbers and runs programs way faster—like finishing a week-long task in an hour! ⚡  
+- **Big Problems:** It can handle massive amounts of data, like analyzing every TikTok video ever made 📈 or simulating a rocket launch 🚀.  
+- **Teamwork:** HPC uses lots of CPUs and GPUs together, like a superhero team saving the day! 🦸‍♂️🦸‍♀️  
+For high schoolers, HPC means you can experiment with AI, games, or science projects that would crash a regular computer. It’s your secret weapon to explore the impossible! 🌌
 ---
 
 ### 🖥️ **What is a CPU?** ⚡  
