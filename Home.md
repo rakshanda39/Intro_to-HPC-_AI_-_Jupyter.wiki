@@ -95,7 +95,7 @@ Imagine you have a **kitchen** 🍳:
 **In a typical HPC setup, you might find multiple GPUs (often in the range of 4-100+ GPUs 💻🖥️) working together in parallel to run simulations, train AI models, and process large datasets efficiently. 🔄🤖**
 
 --- 
-### **🚨 Warning: Please do not use GPU; use CPU instead. 💻**
+### **🚨 Warning: Please avoid using the GPU; use the CPU for this task instead. 💻**
 
 ## 🖥️ Getting Started with Jupyter on HPC  
 
