@@ -249,8 +249,6 @@ print("Nice to meet you, " + name + "!")  # This will print: "Nice to meet you, 
 
 ### 🔗 Additional AI & HPC Resources 📚  
 
-### 🔗 Additional AI & HPC Resources 📚  
-
 - [Microsoft Learn: AI Fundamentals](https://learn.microsoft.com/en-us/training/paths/azure-ai-fundamentals/)
 - [Microsoft Learn: Introduction to Python](https://learn.microsoft.com/en-us/training/paths/python-first-steps/)
 - [Microsoft Learn: Machine Learning Basics](https://learn.microsoft.com/en-us/training/paths/machine-learning/)
