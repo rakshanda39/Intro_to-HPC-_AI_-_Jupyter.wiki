@@ -93,6 +93,7 @@ Imagine you have a **kitchen** 🍳:
 🔹 **CPU = The brain of your computer!** 🖥️  
 
 --- 
+### **🚨 Warning: Please do not use GPU; use CPU instead. 💻**
 
 ## 🖥️ Getting Started with Jupyter on HPC  
 
