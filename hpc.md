@@ -112,27 +112,6 @@ Imagine you have a **kitchen** 🍳:
 
 --- 
 
-### 🎮 **When Do You Need GPUs & How Many?** 🤔  
-
-GPUs are best for tasks that need lots of power. Here’s when to use them:
-
-- **Small AI Projects (e.g., ChatGPT demos)** 🤖💬  
-  - **1 GPU** is enough. Like one strong cook making a quick dish. 👩‍🍳🍕
-
-- **Training Larger AI Models (e.g., image recognition)** 🖼️  
-  - **2-4 GPUs** for faster results. More GPUs = quicker training! ⏩
-
-- **Big Projects (e.g., video games or weather forecasts)** 🎮  
-  - **8-16 GPUs** for large tasks. Like a team of cooks working together. 👨‍🍳👩‍🍳
-
-**Tips:**  
-- **Start small:** 1 GPU for small tasks. 🌱  
-- **Scale up:** Add more GPUs when needed. 🍽️  
-- **Teamwork:** GPUs work best together. 🤝
-
-For this workshop, we'll use CPUs, but now you know when GPUs are useful! 🚀
-
-
 ### **🚨 Warning: Please avoid using the GPU; use the CPU for this task instead. 💻**
 
 ---
