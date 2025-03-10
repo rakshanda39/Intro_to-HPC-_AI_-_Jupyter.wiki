@@ -1,7 +1,7 @@
 # 🚀✨ Workshop 1 (HPC Version): ✨ AI Magic with Jupyter on High-Performance Computer (HPC)! ✨🚀
 
 ## 🎯 Goal  
-🎉 Welcome, future AI explorer! In this fun and interactive workshop, you'll discover how AI works, see cool demos, and even write your first AI-powered Python code—all while using **CSUSB's High-Performance Computing (HPC) system**. 🤖🔥  
+🎉 Learn how AI works through fun demos and hands-on coding! In this interactive workshop, you'll **explore AI concepts, experiment with real-world examples, and write your first AI-powered Python code**—no experience needed—using **CSUSB's High-Performance Computing (HPC) system**. 🤖🔥  
 
 ## 📌 What You Will Learn 🧠💡  
 ✅ What AI is and how you already use it every day 🎬📱🤖  
