@@ -140,14 +140,7 @@ Let’s get you authenticated! Here’s how:
    - Open [CI Logon](https://csusb-hpc.nrp-nautilus.io/) in your browser.  
    - You’ll see a consent form asking for access to your credentials.  
 
-2️⃣ **Review the Attribute Release**  
-   The CSUSB HPC system requires access to:  
-   - Your CI Logon **user ID** 🆔  
-   - Your **name** 📛  
-   - Your **email address** 📧  
-   - Your **username and institution** 🏢  
-
-3️⃣ **Select Your Identity Provider & Log In**  
+2️⃣ **Select Your Identity Provider & Log In**  
    - Choose **"California State University, San Bernardino"** 🎓 from the dropdown.  
    - Check **"Remember this selection"** to save time next login. ✅  
    - Click **Log On** to proceed. 🚀  
