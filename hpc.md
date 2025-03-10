@@ -1,4 +1,4 @@
-# 🚀✨ **Workshop 1 (HPC Version): ✨AI Magic with Jupyter!** ✨🚀
+# 🚀✨ **Workshop 1 (HPC Version): ✨Intro to HPC, AI & Jupyter!** ✨🚀
 
 ---
 
@@ -49,7 +49,7 @@ No coding needed! Teach AI to recognize hand gestures (✋✊✌️).
 
 ---
 
-## 🖥️ **3. Getting Started with Jupyter Notebooks & Understanding GPUs in HPC**
+## 🖥️ **3. Understanding Jupyter, CPU & GPUs in HPC**
 ### **What is a Jupyter Notebook? 📒**  
 A Jupyter Notebook is like a smart digital notebook where you can write and run Python code in small sections (cells). Think of it as typing notes and instantly running experiments on a computer! 📝💡  
 
