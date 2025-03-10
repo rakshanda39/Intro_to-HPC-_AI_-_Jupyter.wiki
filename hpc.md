@@ -290,8 +290,8 @@ print("Nice to meet you, " + name + "!")  # This will print: "Nice to meet you, 
 ✅ We trained an AI—without writing any code! 🎓🤖  
 🚀 **Next Workshop:** We’ll explore real AI datasets and make colorful charts using Python! 📊✨
 ### 🔗 **Additional AI Resources** 📚
-- [Google Colab Guide](https://research.google.com/colaboratory/faq.html)
-- [Google Colab: Getting Started](https://colab.research.google.com/notebooks/intro.ipynb)
+- [CSUSB HPC Guide](https://www.csusb.edu/faculty-center-for-excellence/idat/high-performance-computing)
+- [Google Colab Guide](https://colab.research.google.com/notebooks/welcome.ipynb)
 - [Microsoft Learn - Python for Beginners](https://learn.microsoft.com/en-us/training/paths/beginner-python/)
 - [Google AI Hub](https://ai.google/)
   
