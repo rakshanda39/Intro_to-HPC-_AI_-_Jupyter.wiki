@@ -190,10 +190,12 @@ Your HPC Jupyter environment is ready—let’s start coding!
 ##  🐍 4. Your First Python Code (Step-by-Step) 🚀
 
 ### 🔹 Print a Message 📢
-[**ChatGPT explanation for the code**](https://chatgpt.com/share/67ca8582-ff54-8007-8b54-fdb20e7a2eae) 
+ 
 ### **Step 2: Add a New Code Cell**                              
 1️⃣ Click **+ Code** in the top left to add a new code cell.        
 2️⃣ Copy and paste the following into the new code cell.
+
+[**ChatGPT explanation for the code**](https://chatgpt.com/share/67ca8582-ff54-8007-8b54-fdb20e7a2eae)
 ```python
 # The print function outputs the message to the screen
 print("Hello AI World!")  # This will display "Hello AI World!" in the output
@@ -205,10 +207,12 @@ print("Hello AI World!")  # This will display "Hello AI World!" in the output
 ---
 
 ### 🔹 Do Basic Math ➕➖
-[**ChatGPT explanation for the code**](https://chatgpt.com/share/67ca85e9-14e4-8007-915e-52296edf7a85) 
+ 
 ### **Step 4: Add a New Code Cell**  
 1️⃣ Click **+ Code** to add another code cell.  
 2️⃣ Copy and paste the following code into the new code cell.
+
+[**ChatGPT explanation for the code**](https://chatgpt.com/share/67ca85e9-14e4-8007-915e-52296edf7a85)
 ```python
 # Assigning the value 10 to variable 'a'
 a = 10
@@ -230,10 +234,12 @@ print("The sum is:", sum)  # This will print: "The sum is: 15"
 ---
 
 ### 🔹 AI-Powered Interaction 🤖 
-[**ChatGPT explanation for the code**](https://chatgpt.com/share/67ca863c-1224-8007-af21-fac1f0d866a5) 
+
 ### **Step 6: Add a New Code Cell**          
 1️⃣ Click **+ Code** to add another code cell.  
 2️⃣ Copy and paste the following code into the new code cell.
+
+[**ChatGPT explanation for the code**](https://chatgpt.com/share/67ca863c-1224-8007-af21-fac1f0d866a5) 
 ```python
 # Asking the user for their name and storing the input in the variable 'name'
 name = input("What’s your name? ")
