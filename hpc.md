@@ -108,9 +108,22 @@ Imagine you have a **kitchen** 🍳:
 🔹 **GPU = Best for AI, graphics, and big projects!** 🚀  
 🔹 **CPU = The brain of your computer!** 🖥️  
 
-**In a typical HPC setup, you might find multiple GPUs (often in the range of 4-100+ GPUs 💻🖥️) working together in parallel to run simulations, train AI models, and process large datasets efficiently. 🔄🤖**
+---
 
---- 
+### 🎮 **When Do You Need GPUs & How Many?** 🤔  
+GPUs are your go-to when you’re working on **big, parallel tasks** that need tons of power! Here’s when you’d want them and how many you might need:  
+
+- **Small AI Projects (e.g., ChatGPT demos)** 🤖💬
+  - If you’re just working with a small AI model (the ones in this workshop), **1 GPU** is enough. 🤖
+  - It’s like having one super-strong cook whip up a quick dish! 👩‍🍳🍕 
+- **Training Bigger AI Models (e.g., recognizing 1000s of images)** 🖼️
+  - For training an AI to spot cats in pics 🐾, you might need **2-4 GPUs**. 
+  - More GPUs = faster training, so you’re not waiting all day! ⏩ 
+- **Huge Simulations (e.g., weather forecasts or video games)** 🎮
+  - For massive projects—like predicting tomorrow’s rain 🌧️ or rendering a next-gen game—you could need **8-16 GPUs** or more! 
+  - It’s like a whole kitchen crew working together! 👨‍🍳👩‍🍳👨‍🍳 
+- **Scientific research or movie CGI** 🎞️
+  - Think Hollywood effects 🎥 or simulating the universe 🌌—you might use **50-100+ GPUs** in an HPC cluster. That’s a GPU army! 💪  
 
 ### **🚨 Warning: Please avoid using the GPU; use the CPU for this task instead. 💻**
 
