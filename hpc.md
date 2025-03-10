@@ -113,31 +113,24 @@ Imagine you have a **kitchen** 🍳:
 --- 
 
 ### 🎮 **When Do You Need GPUs & How Many?** 🤔  
-GPUs are your go-to when you’re working on **big, parallel tasks** that need tons of power! Here’s when you’d want them and how many you might need:  
 
-- **Small AI Projects (e.g., ChatGPT demos)** 🤖💬
-  - If you’re just working with a small AI model (the ones in this workshop), **1 GPU** is enough. 🤖
-  - It’s like having one super-strong cook whip up a quick dish! 👩‍🍳🍕 
- 
-- **Training Bigger AI Models (e.g., recognizing 1000s of images)** 🖼️
-  - For training an AI to spot cats in pics 🐾, you might need **2-4 GPUs**. 
-  - More GPUs = faster training, so you’re not waiting all day! ⏩ 
- 
-- **Huge Simulations (e.g., weather forecasts or video games)** 🎮
-  - For massive projects—like predicting tomorrow’s rain 🌧️ or rendering a next-gen game—you could need **8-16 GPUs** or more! 
-  - It’s like a whole kitchen crew working together! 👨‍🍳👩‍🍳👨‍🍳 
- 
-- **Scientific research or movie CGI** 🎞️
-  - Think Hollywood effects 🎥 or simulating the universe 🌌—you might use **50-100+ GPUs** in an HPC cluster. That’s a GPU army! 💪  
+GPUs are best for tasks that need lots of power. Here’s when to use them:
 
-**How to Optimize GPU Usage:**  
-- **Start Small:** Use 1 GPU for tiny projects to save power and keep it simple. 🌱  
-- **Scale Up Smart:** Add more GPUs only when your task slows down or gets too big—think of it like calling in extra cooks only when the restaurant’s packed! 🍽️  
-- **Teamwork Rules:** In HPC, GPUs work best in teams, so split your task (like training an AI) across them to finish faster! 🤝  
+- **Small AI Projects (e.g., ChatGPT demos)** 🤖💬  
+  - **1 GPU** is enough. Like one strong cook making a quick dish. 👩‍🍳🍕
 
-For this workshop, we’re working with CPUs, but now you know when GPUs could level up your game! 🎮🚀
+- **Training Larger AI Models (e.g., image recognition)** 🖼️  
+  - **2-4 GPUs** for faster results. More GPUs = quicker training! ⏩
 
-Using GPU does not always mean faster work. For smaller works it might slow you down and waste resources. 
+- **Big Projects (e.g., video games or weather forecasts)** 🎮  
+  - **8-16 GPUs** for large tasks. Like a team of cooks working together. 👨‍🍳👩‍🍳
+
+**Tips:**  
+- **Start small:** 1 GPU for small tasks. 🌱  
+- **Scale up:** Add more GPUs when needed. 🍽️  
+- **Teamwork:** GPUs work best together. 🤝
+
+For this workshop, we'll use CPUs, but now you know when GPUs are useful! 🚀
 
 
 ### **🚨 Warning: Please avoid using the GPU; use the CPU for this task instead. 💻**
