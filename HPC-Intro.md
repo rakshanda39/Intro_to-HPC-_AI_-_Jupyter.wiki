@@ -122,7 +122,7 @@ GPUs are your go-to when you’re working on **big, parallel tasks** that need t
 - **Huge Simulations (e.g., weather forecasts or video games)** 🎮
   - For massive projects—like predicting tomorrow’s rain 🌧️ or rendering a next-gen game—you could need **8-16 GPUs** or more! 
   - It’s like a whole kitchen crew working together! 👨‍🍳👩‍🍳👨‍🍳 
-- **Scientific research or movie CGI** 🎞️
+- **Scientific research or movie computer-generated imagery (CGI)** 🎞️
   - Think Hollywood effects 🎥 or simulating the universe 🌌—you might use **50-100+ GPUs** in an HPC cluster. That’s a GPU army! 💪  
 
 ### **🚨 Warning: Please avoid using the GPU; use the CPU for this task instead. 💻**
