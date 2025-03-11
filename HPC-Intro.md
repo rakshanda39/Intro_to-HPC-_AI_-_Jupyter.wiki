@@ -146,12 +146,14 @@ Let’s get you authenticated! Here’s how:
 
 1️⃣ **Go to the CI Logon Portal**  
    - Open [CI Logon](https://csusb-hpc.nrp-nautilus.io/) in your browser.  
-   - You’ll see a consent form asking for access to your credentials.  
+   - Click **Sign in with CILogon** 
 
 2️⃣ **Select Your Identity Provider & Log In**  
    - Choose **"California State University, San Bernardino"** 🎓 from the dropdown.  
    - Check **"Remember this selection"** to save time next login. ✅  
    - Click **Log On** to proceed. 🚀  
+
+<img width="462" alt="image" src="https://github.com/user-attachments/assets/8fc86b2c-1526-46cc-a9d9-26e448be57d9" />
 
 ---
 
@@ -183,8 +185,7 @@ Your HPC Jupyter environment is ready—let’s start coding!
 3️⃣ **Run Your Code & Save Your Work**  
    - Type your **Python code** and press **Shift + Enter** to run.  
    - Save often to keep your work safe! 💾  
-
-💡 **Why HPC Jupyter?** No installation required! Just log in, launch your Jupyter server, and start coding on a powerful computing system. 🚀  
+  
 
 ---
 
