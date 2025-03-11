@@ -288,6 +288,7 @@ print("Nice to meet you, " + name + "!")  # This will print: "Nice to meet you, 
 - [CSUSB HPC Guide](https://www.csusb.edu/faculty-center-for-excellence/idat/high-performance-computing)
 - [Google Colab Guide](https://colab.research.google.com/notebooks/welcome.ipynb)
 - [Google's Python Class](https://developers.google.com/edu/python/)
+- [Fundamental AI Concepts](https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/)
   
 
 🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀 
