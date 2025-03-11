@@ -137,7 +137,7 @@ GPUs are your go-to when you’re working on **big, parallel tasks** that need t
 
 ---
 
-## 🖥️ Getting Started with Jupyter on HPC  
+## 🖥️ 4. Getting Started with Jupyter on HPC  
 
 We will use **CSUSB’s High-Performance Computing (HPC) system** to run our AI code. Follow these steps to access **JupyterHub on HPC**.
 
@@ -189,7 +189,7 @@ Your HPC Jupyter environment is ready—let’s start coding!
 
 ---
 
-##  🐍 4. Your First Python Code (Step-by-Step) 🚀
+##  🐍 5. Your First Python Code (Step-by-Step) 🚀
 
 ### 🔹 Print a Message 📢
  
@@ -261,7 +261,7 @@ print("Nice to meet you, " + name + "!")
 
 ---
 
-##  🎭 **5. No-Code AI Activity (Hands-On!)**
+##  🎭 **6. No-Code AI Activity (Hands-On!)**
 ### 🔹 Train Your Own AI! 🏆
 1️⃣ Go to [Teachable Machine](https://teachablemachine.withgoogle.com/train)      
 2️⃣ Choose **Image Project → Standard Image Model**  
@@ -275,7 +275,7 @@ print("Nice to meet you, " + name + "!")
 
 ---
 
-##  🎯 **6. Wrap-Up & Next Steps**   
+##  🎯 **7. Wrap-Up & Next Steps**   
 🎉 Great job! You explored AI, learned Python, and even trained an AI model! Here’s what we covered:
 ✅ AI is all around us—from voice assistants to movie recommendations! 🎥🎶  
 ✅ Jupyter Notebooks let us write and run Python code in the cloud ☁️💻  
