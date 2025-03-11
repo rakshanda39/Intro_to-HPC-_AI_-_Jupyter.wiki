@@ -58,15 +58,7 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 ---
 
 ### 🖥️ **What is HPC?** ⚡  
-
-**HPC = Supercharged Computing! 🚀**  
-High-Performance Computing (HPC) uses powerful computers to solve complex problems much faster than regular computers. Scientists, engineers, and AI researchers use HPC to process massive amounts of data efficiently.  
-
-🔬 **Where is HPC Used?**  
-- 💊 **Drug Discovery** (e.g., simulating molecules for new medicines)  
-- 🌎 **Weather Forecasting** (e.g., predicting hurricanes and climate patterns)  
-- 🚀 **Space Exploration** (e.g., analyzing astronomical data for NASA)  
-- 🎮 **AI & Machine Learning** (e.g., training deep learning models on GPUs)      
+High-Performance Computing (HPC) is like a **supercharged computer lab** that can process huge amounts of data and run complex simulations **way faster** than a regular computer. It uses both CPUs (Central Processing Units) and GPUs (Graphics Processing Units) to tackle different types of tasks efficiently.🚀💡  
 
 🔹 **HPC = A Supercomputer for Science & AI!** 🔬⚡
 
