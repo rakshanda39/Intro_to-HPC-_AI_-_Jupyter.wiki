@@ -214,7 +214,7 @@ print("Hello AI World!")
 1️⃣ Click **+ Code** to add another code cell.  
 2️⃣ Copy and paste the following code into the new code cell.
 
-[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d0e086-ded8-800b-b212-823aaa87f594)
+[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d0f3e3-0e7c-800b-a143-997a03ba908a)
 ```python
 # Assigning the value 10 to variable 'a'
 a = 10
