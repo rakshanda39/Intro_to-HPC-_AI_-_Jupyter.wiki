@@ -164,7 +164,7 @@ Now that you’re logged in, let’s start **Jupyter on HPC**!
    - Once inside JupyterHub, you’ll see a **server configuration page**.  
 
 2️⃣ **Start Your Server!** 🚀  
-   - Click the **big orange Start button** to launch your Jupyter environment! 🎉  
+   - Scroll down and click the **big orange Start button** to launch your Jupyter environment! 🎉  
    - **Stopping Your Server:** When finished, go to **File > Hub Control Panel > Stop Server** to properly exit.  
 
 ---
