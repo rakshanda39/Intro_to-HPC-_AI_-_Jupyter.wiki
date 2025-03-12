@@ -241,7 +241,7 @@ print("The sum is:", sum)
 1️⃣ Click **+ Code** to add another code cell.  
 2️⃣ Copy and paste the following code into the new code cell.
 
-[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d0e0db-22c8-800b-9caa-470c6045d528) 
+[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d0f43c-faf0-800b-a095-50d90df55d84) 
 ```python
 # Asking the user for their name and storing the input in the variable 'name'
 name = input("What’s your name? ")
