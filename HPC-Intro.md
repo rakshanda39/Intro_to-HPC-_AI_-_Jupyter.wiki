@@ -192,7 +192,7 @@ Your HPC Jupyter environment is ready—let’s start coding!
 
 ### 🔹 Print a Message 📢
  
-### **Step 2: ➕🐍 Add a New Code Cell**                              
+### **➕🐍 Add a New Code Cell**                              
 1️⃣ Click **+ Code** in the top left to add a new code cell.        
 2️⃣ Copy and paste the following into the new code cell.
 
@@ -201,7 +201,6 @@ Your HPC Jupyter environment is ready—let’s start coding!
 # The print function outputs the message to the screen
 print("Hello AI World!")  
 ```
-### **Step 3: Run the Code**
 ▶ Click **Run** (▶) and check the output!   
 ✅ If done correctly, you should see: `Hello AI World!` printed below the cell.
 
@@ -209,7 +208,7 @@ print("Hello AI World!")
 
 ### 🔹 Do Basic Math ➕➖
  
-### **Step 4: ➕🐍 Add a New Code Cell**  
+### **➕🐍 Add a New Code Cell**  
 1️⃣ Click **+ Code** to add another code cell.  
 2️⃣ Copy and paste the following code into the new code cell.
 
@@ -227,7 +226,6 @@ sum = a + b
 # Printing the result of the sum to the screen
 print("The sum is:", sum)  
 ```
-### **Step 5: Run the Code**
 ▶ Click **Run** (▶) and check the output. 
 🧐 **What’s happening?** The computer adds `10 + 5` and prints the result! 🔢      
 ✅ AI will calculate the sum for you: The sum is 15! 🎉
@@ -236,7 +234,7 @@ print("The sum is:", sum)
 
 ### 🔹 AI-Powered Interaction 🤖 
 
-### **Step 6: ➕🐍 Add a New Code Cell**          
+### **➕🐍 Add a New Code Cell**        
 1️⃣ Click **+ Code** to add another code cell.  
 2️⃣ Copy and paste the following code into the new code cell.
 
@@ -248,7 +246,6 @@ name = input("What’s your name? ")
 # Printing a greeting message that includes the user's name
 print("Nice to meet you, " + name + "!")  
 ```
-### **Step 7: Run the Code**
 ▶ Click **Run** (▶) , then type your name in the box that appears and hit Enter  
 ✅ AI will greet you with: `Nice to meet you, [Your Name]!
 
