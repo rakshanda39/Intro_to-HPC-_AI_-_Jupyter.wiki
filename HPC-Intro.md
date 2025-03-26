@@ -286,7 +286,7 @@ print("Nice to meet you, " + name + "!")
 ### 🔗 **Additional AI Resources** 📚
 - [CSUSB HPC Guide](https://www.csusb.edu/faculty-center-for-excellence/idat/high-performance-computing)
 - [Google Colab Guide](https://colab.research.google.com/notebooks/welcome.ipynb)
-- [Google's Python Class](https://developers.google.com/edu/python/)
+- [The Python Tutorial](https://docs.python.org/3/tutorial/)
 - [Artificial Intelligence for Beginners](https://microsoft.github.io/AI-For-Beginners/?id=artificial-intelligence-for-beginners-a-curriculum)
   
 
