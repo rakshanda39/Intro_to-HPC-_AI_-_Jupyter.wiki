@@ -3,7 +3,7 @@
 ---
 
 ## 🎯 **Goal**
-🎉 Welcome, future AI explorer! In this fun and interactive workshop, you'll discover **how AI works, see cool demos, and even write your first AI-powered Python code**—all while using **CSUSB's High-Performance Computing (HPC) system**! 🚀
+🎉 Welcome, future AI explorer! In this fun and interactive workshop, you'll discover **how AI works, see cool demos, and even write your first AI-powered Python code** — all while using **CSUSB's High-Performance Computing (HPC) system**! 🚀
 
 ---
 
