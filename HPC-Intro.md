@@ -288,7 +288,7 @@ print("Nice to meet you, " + name + "!")
 - [CSUSB HPC Guide](https://www.csusb.edu/faculty-center-for-excellence/idat/high-performance-computing)
 - [Google Colab Guide](https://colab.research.google.com/notebooks/welcome.ipynb)
 - [Google's Python Class](https://developers.google.com/edu/python/)
-- [Fundamental AI Concepts](https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/)
+- [Artificial Intelligence for Beginners](https://microsoft.github.io/AI-For-Beginners/?id=artificial-intelligence-for-beginners-a-curriculum)
   
 
 🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀 
