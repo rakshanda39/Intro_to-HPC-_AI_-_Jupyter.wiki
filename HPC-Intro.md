@@ -226,7 +226,7 @@ sum = a + b
 # Printing the result of the sum to the screen
 print("The sum is:", sum)  
 ```
-▶ Click **Run** (▶) and check the output. 
+▶ Click **Run** (▶) and check the output. <br>
 🧐 **What’s happening?** The computer adds `10 + 5` and prints the result! 🔢      
 ✅ AI will calculate the sum for you: The sum is 15! 🎉
 
@@ -250,7 +250,6 @@ print("Nice to meet you, " + name + "!")
 ✅ AI will greet you with: `Nice to meet you, [Your Name]!
 
 🎯 **Challenge:** Modify the message or numbers and rerun!
-
 💡 **Extra Tip:** Google Colab allows you to run one code block at a time. If something goes wrong, just re-run the block!  
 
 ---
