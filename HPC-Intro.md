@@ -192,7 +192,7 @@ Your HPC Jupyter environment is ready—let’s start coding!
 
 ### 🔹 Print a Message 📢
  
-### **Step 2: Add a New Code Cell**                              
+### **Step 2: ➕🐍 Add a New Code Cell**                              
 1️⃣ Click **+ Code** in the top left to add a new code cell.        
 2️⃣ Copy and paste the following into the new code cell.
 
@@ -209,7 +209,7 @@ print("Hello AI World!")
 
 ### 🔹 Do Basic Math ➕➖
  
-### **Step 4: Add a New Code Cell**  
+### **Step 4: ➕🐍 Add a New Code Cell**  
 1️⃣ Click **+ Code** to add another code cell.  
 2️⃣ Copy and paste the following code into the new code cell.
 
@@ -236,7 +236,7 @@ print("The sum is:", sum)
 
 ### 🔹 AI-Powered Interaction 🤖 
 
-### **Step 6: Add a New Code Cell**          
+### **Step 6: ➕🐍 Add a New Code Cell**          
 1️⃣ Click **+ Code** to add another code cell.  
 2️⃣ Copy and paste the following code into the new code cell.
 
@@ -286,7 +286,8 @@ print("Nice to meet you, " + name + "!")
 ### 🔗 **Additional AI Resources** 📚
 - [CSUSB HPC Guide](https://www.csusb.edu/faculty-center-for-excellence/idat/high-performance-computing)
 - [Google Colab Guide](https://colab.research.google.com/notebooks/welcome.ipynb)
-- [The Python Tutorial](https://docs.python.org/3/tutorial/)
+- [Python Introduction](https://www.w3schools.com/python/python_intro.asp)
+⚠ **Warning**: Please use only the two green buttons (“Previous” and “Next”) to navigate the tutorial. Avoid clicking on other links to prevent being redirected to ads.
 - [Artificial Intelligence for Beginners](https://microsoft.github.io/AI-For-Beginners/?id=artificial-intelligence-for-beginners-a-curriculum)
   
 
