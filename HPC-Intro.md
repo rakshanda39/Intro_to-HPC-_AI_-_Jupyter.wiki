@@ -201,7 +201,8 @@ Your HPC Jupyter environment is ready—let’s start coding!
 # The print function outputs the message to the screen
 print("Hello AI World!")  
 ```
-[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4b2ac-9fc4-800e-bd82-c8dd2d9e8619)         
+[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4b2ac-9fc4-800e-bd82-c8dd2d9e8619) 
+        
 ▶ Click **Run** (▶) and check the output!   
 ✅ If done correctly, you should see: `Hello AI World!` printed below the cell.
 
@@ -227,7 +228,8 @@ sum = a + b
 # Printing the result of the sum to the screen
 print("The sum is:", sum)  
 ```
-[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4b3c9-02d0-800e-9040-48507ab4de7f)             
+[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4b3c9-02d0-800e-9040-48507ab4de7f)
+             
 ▶ Click **Run** (▶) and check the output. <br>
 🧐 **What’s happening?** The computer adds `10 + 5` and prints the result! 🔢      
 ✅ AI will calculate the sum for you: The sum is 15! 🎉
@@ -248,6 +250,8 @@ name = input("What’s your name? ")
 # Printing a greeting message that includes the user's name
 print("Nice to meet you, " + name + "!")  
 ```
+[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4b4d3-7390-800e-89f7-a15c444f0556)
+
 ▶ Click **Run** (▶) , then type your name in the box that appears and hit Enter  
 ✅ AI will greet you with: `Nice to meet you, [Your Name]!
 
