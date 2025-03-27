@@ -201,6 +201,7 @@ Your HPC Jupyter environment is ready—let’s start coding!
 # The print function outputs the message to the screen
 print("Hello AI World!")  
 ```
+[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4b2ac-9fc4-800e-bd82-c8dd2d9e8619)
 ▶ Click **Run** (▶) and check the output!   
 ✅ If done correctly, you should see: `Hello AI World!` printed below the cell.
 
