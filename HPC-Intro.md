@@ -201,7 +201,7 @@ Your HPC Jupyter environment is ready—let’s start coding!
 # The print function outputs the message to the screen
 print("Hello AI World!")  
 ```
-[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4b2ac-9fc4-800e-bd82-c8dd2d9e8619)
+[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4b2ac-9fc4-800e-bd82-c8dd2d9e8619)         
 ▶ Click **Run** (▶) and check the output!   
 ✅ If done correctly, you should see: `Hello AI World!` printed below the cell.
 
@@ -227,6 +227,7 @@ sum = a + b
 # Printing the result of the sum to the screen
 print("The sum is:", sum)  
 ```
+[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4b3c9-02d0-800e-9040-48507ab4de7f)             
 ▶ Click **Run** (▶) and check the output. <br>
 🧐 **What’s happening?** The computer adds `10 + 5` and prints the result! 🔢      
 ✅ AI will calculate the sum for you: The sum is 15! 🎉
