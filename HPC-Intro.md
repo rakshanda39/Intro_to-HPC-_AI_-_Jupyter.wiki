@@ -284,7 +284,7 @@ Congratulations, AI Explorer! 🎊 You've successfully completed **Intro to HPC,
 ✅ Ran your first Python code in Jupyter! 🐍💡  
 ✅ Experienced no-code AI by training your own models 🚀  
 
-🚀 Next Workshop: [📊 Visualize AI Data!](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/personal-computer-data-exploration)
+🚀 Next Workshop: [📊 Visualize AI Data!](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/hpc-data-exploration)
 
 ---
 
