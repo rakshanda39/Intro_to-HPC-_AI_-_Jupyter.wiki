@@ -1,4 +1,4 @@
-# 🚀✨ **Workshop 1 (HPC Version): ✨Intro to HPC, AI & Jupyter!** ✨🚀
+# 🚀✨ **HPC: ✨Intro to HPC, AI & Jupyter!** ✨🚀
 
 ---
 
