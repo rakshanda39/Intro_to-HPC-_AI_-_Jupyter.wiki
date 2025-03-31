@@ -274,6 +274,21 @@ print("Nice to meet you, " + name + "!")
 
 ---
 
+## 🎯 **6. Wrap-Up & Next Steps**  
+
+Congratulations, AI Explorer! 🎊 You've successfully completed **Intro to HPC, AI & Jupyter!** In this workshop, you:  
+
+✅ Discovered how AI is part of your daily life 🤖  
+✅ Explored cool AI tools like ChatGPT and DALL·E 🎨💬  
+✅ Learned about Jupyter Notebooks and HPC 🖥️⚡  
+✅ Ran your first Python code in Jupyter! 🐍💡  
+✅ Experienced no-code AI by training your own models 🚀  
+
+🚀 Next Workshop: [📊 Visualize AI Data!](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/personal-computer-data-exploration)
+
+---
+
+
 ### 🔗 **Additional AI Resources** 📚   
 - [Google Colab Guide](https://colab.research.google.com/)     
 - [Python Introduction](https://www.w3schools.com/python/python_intro.asp) (Use only the two green buttons “Previous” and “Next” to navigate the tutorial and avoid ads.)<br>
